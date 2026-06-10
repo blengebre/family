@@ -8,3 +8,5 @@ jupyter
 ipykernel
 nltk
 sacrebleu
+tensorboard
+Flask
